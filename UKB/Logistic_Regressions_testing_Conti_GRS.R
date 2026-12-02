@@ -145,7 +145,8 @@ dxdownload("Callum/GRSs/PagadalaGRS_285.tsv")    # Calculated Pagadala (2022) GR
 
 PCaCases_HES<-read_ICD10(ICD10_case_inclusion_codes) # Creates a dataframe of *almost* all recorded prostate cancer diagnoses in HES records
 # Z85.46 (Z8546 in UKB format) is "Personal history of malignant neoplasm of prostate" and R97.21 (R9721 in UKB format) is 
-# "Elevated prostate specific antigen (PSA)". Adding these to read_ICD10 does not add any cases
+# "Elevated prostate specific antigen (PSA)". Adding these to read_ICD10 does not add any cases because codes are
+# only given to 4 digits
 
 PCaCases_ICD9<-read_ICD9(ICD9_case_inclusion_codes) 
 # V10.46 (V1046 in UKB format) is "Personal history of malignant neoplasm of prostate". Adding this to read_ICD9 does not add any cases
